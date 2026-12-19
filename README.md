@@ -18,6 +18,12 @@
 
 ## 📂 Featured Projects
 
+### File-Beamer
+> Transfer files, folders, texts and links between your computer and smartphone, in both directions, encrypted and directly over your Wi-Fi. The phone needs no app, just its browser.
+**📦 Repo:** [github.com/tron4x/file-beamer](https://github.com/tron4x/file-beamer) — File-Beamer
+<img src="File-Beamer.png" alt="File-Beamer" width="1024" />
+
+---
 ### 🌐 TronLinkHub
 > A modern, containerized web application for managing and organizing your links and services.
 
