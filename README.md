@@ -24,7 +24,7 @@
 
 **📦 Repo:** [github.com/tron4x/file-beamer](https://github.com/tron4x/file-beamer) — File-Beamer
 
-<img src="File-Beamer-Demo.gi" alt="File-Beamer" width="1024" />
+<img src="File-Beamer-Demo.gif" alt="File-Beamer" width="640" />
 
 ---
 ### 🌐 TronLinkHub
