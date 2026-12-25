@@ -18,6 +18,12 @@
 
 ## 📂 Featured Projects
 
+### GMR-MUC
+Motorcycle touring map.
+Coming up next...
+<img src="demo.gif" alt="File-Beamer" width="640" />
+
+---
 ### File-Beamer
 > Transfer files, folders, texts and links between your computer and smartphone, in both directions,
 > <br>encrypted and directly over your Wi-Fi. The phone needs no app, just its browser.
