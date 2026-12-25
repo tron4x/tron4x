@@ -21,7 +21,7 @@
 ### GMR-MUC
 Motorcycle touring map. 
 <br>Self-hosted motorcycle touring map from Bavaria to Greece: curvy tours, ferries, day stages, turn-by-turn navigation.
-<br>Coming up next...
+<br>Coming up next...<br>
 <img src="demo.gif" alt="File-Beamer" width="640" />
 
 ---
